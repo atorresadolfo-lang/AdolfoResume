@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset ="UTF-8">
+        <title>Resume</title>
+        <link href="resumeStyles.css" rel="stylesheet">
+    </head>
+    <body>
+        <header>
+            <h1>Adolfo Angel Torres Reyes</h1>
+        </header>
+        <nav>
+            <a href="file:cover-letter.html">Cover Letter</a> |
+            <a href="career-goals.html">Career Goals</a>
+        </nav>
+        <main>
+            <section>
+                <strong><div id="date"></div></strong>
+                <script>
+                    const today = new Date();
+                    const todaysDate = today.toDateString();
+                    document.getElementById("date").textContent = todaysDate;
+                    console.log("Thank you for taking a look at my resume!")
+                </script>
+            </section>
+            <section>
+                <div><h2>SUMMARY OF QUALIFICATIONS</h2></div>
+                <ul id="qualifications">
+                    <li>Proficiency with Python</li>
+                    <li>Proficiency with HTML</li>
+                    <li>Skills in problem-solving</li>
+                    <li>Certified in Microsoft Office applications</li>
+                </ul>
+            </section>
+            <section>
+                <h2>EDUCATION</h2>
+                <h3>High School Diploma, North Houston Early College High School | Houston, TX<span class="date">June 2021</span></h3>
+                <hr></hr>
+                <h3>Associate of science, Houston Community College | Houston, TX <span class="date">June 2021</span></h3>
+                <hr></hr>
+                <h3>Associate of science, Pre-Nursing, Houston Community College | Houston, TX <span class="date">December 2023</span></h3>
+                <hr></hr>
+                <h3>Associates of science, Psychology (nearly complete), Houston Community College | Houston, TX <span class="date">December 2024</span></h3>
+                <hr></hr>
+                <h3>Bachelor's of Science, Software Engineering (in progress), Western Governors University <span class="date">May 2029</span></h3>
+                <table class="relcourse">
+                    <caption><strong>Relevant Coursework</strong></caption>
+                    <tr>
+                        <td>AP Comp Sci</td>
+                        <td>AP Calculus</td>
+                        <td>Algebra II</td>
+                        <td>AP Stats</td>
+                        <td>AP Physics</td>
+                    </tr>
+                    <tr>
+                        <td>Computer Applications</td>
+                        <td>College Algebra</td>
+                        <td>English Comp</td>
+                        <td>Gen Chemistry</td>
+                        <td>Public Speaking</td>
+                    </tr>
+                    <tr>
+                        <td>Scripting & Programming</td>
+                        <td>IT Leadership Foundations</td>
+                        <td>Intro to Python</td>
+                        <td colspan="2">Web Development Foundations</td>
+                    </tr>
+                </table>
+            </section>
+            <section>
+                <h2>RELEVANT EXPERIENCE</h2>
+                <h3>AP Computer Science Project</h3>
+                <ol>
+                    <li>Developed a circus horror theme clicking game on code.org that earned a 5 on the AP Computer Science Exam</li>
+                    <li>Used event-based <em>programming and conditional logic</em> that kept score of mini-games, and a jump scare mechanic</li>
+                    <li>Improved <strong>problem-solving skills</strong> and <strong>debugging skills</strong></li>
+                </ol>
+            </section>
+            <section>
+                <h2>EXTRACURRICULARS</h2>
+                
+                <h3>Science National Honor Society</h3>
+                <article>
+                    <p>Organization dedicated to the study of science where research was shared amongst members.<br>
+                    Member for 2 years</p>
+                </article>
+                
+                <h3>Community Service: 400 Hours</h3>
+                <article>
+                    <p>Collected books for donation<br>
+                    Helped first-year students navigate their first year<br>
+                    Document filing</p>
+                </article>
+            </section>
+        </main>
+        <footer>
+            Site by Adolfo Torres
+        </footer>
+    </body>
+
+</html>
